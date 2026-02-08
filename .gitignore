@@ -1,0 +1,112 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+target/
+*.egg-info/
+.bundle/
+log/
+tmp/
+vendor/
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Logs
+*.log
+
+# Next.js
+.next/
+out/
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# Temporary folders
+tmp/
+temp/
+
+# Compiled CSS
+*.css.map
+
+# Package manager
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Docker
+.dockerignore
+
+# Better Auth
+.auth/
+
+# Backend artifacts (if any Python backend exists)
+*.py,cover
+.pytest_cache/
+htmlcov/
+.tox/
+
+# Frontend build artifacts
+public/build/
+assets/build/
+
+# Database files (if any local DB)
+*.db
+*.db.sql
+
+# Certificates
+*.crt
+*.key
+*.pem
+
+# Configuration
+config.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug files
+debug.log
+*.trace
+
+# Lock files
+*.lock
+
+# System files
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+desktop.ini
